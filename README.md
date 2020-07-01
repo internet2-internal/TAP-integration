@@ -1,4 +1,3 @@
 # TAP Integration Home
-Repo for TAP Data Structures and APIs Working Group artifacts
+Repo for InCommon Trusted Access Platform Integration Artifacts
 
-Created 2020-07-01   khazelton

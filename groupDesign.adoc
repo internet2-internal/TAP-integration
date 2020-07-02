@@ -1,0 +1,15 @@
+=== Group Design for IAM
+
+Looking through Grouper Training materials for examples and exercises to build on
+
+Grouper School 201.1:  https://docs.google.com/presentation/d/1_6h3OQqB9XqPEggKzrwvkNcfKKbN6qQHKVJbAFu5Ax8/edit#slide=id.g5c7b068cf7_0_24[Basis and Reference Groups part 1], slide 8, “Hands on: All Students Reference Group”
+
+Grouper School 201.2: https://docs.google.com/presentation/d/1m0eVpgvQ3O5Ljp3PFPyewLtV0GouEquSNjU6g7M3vA8/edit#slide=id.p[Basis and Reference Groups part 2], “Hands on: Other students”
+
+Grouper School 201.3: https://docs.google.com/presentation/d/1D_6XH_DPlzQCuAiB9cdlp18zJ6UndW7T4v8qC3x-KME/edit#slide=id.p[Access Policy Groups]
+
+Grouper School 201.4: https://docs.google.com/presentation/d/1BIocAbosOEHHhbdQRslRac-xMHR0OJQr6qBtkQ0V9lM/edit#slide=id.p[eduPersonAffiliation for Authorization]
+
+Grouper School 201.5: https://docs.google.com/presentation/d/1wbwbjJSzouaJ2yZ_mOcbGTPR6pXD06IEDWUwFiHs4Cw/edit#slide=id.g5b9ef9afc5_1_44[Policy groups and static application permissions, eduPerson entitlement for student access to the wiki]
+
+Grouper School 201.6: https://docs.google.com/presentation/d/1ofMewg8MGJawJDWXBit8uVzuu8t5_yEkCyQxTVoDoBU/edit#slide=id.p[Policy groups and dynamic application permissions, Subject to Role assignments in Grouper]
